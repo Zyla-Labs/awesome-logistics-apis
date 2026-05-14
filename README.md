@@ -92,6 +92,7 @@ A curated list of APIs for logistics, shipping, freight, and supply chain manage
 | API | Description | Free Tier | Link |
 |-----|-------------|-----------|------|
 | **⭐ FreightPulse** | All-in-one logistics intelligence: port congestion, freight rates, disruptions, fuel prices, carrier data. One API key, unified response format. | ✅ 100 calls/mo | [freightpulsehq.com](https://freightpulsehq.com) |
+| **Packrift MCP** | Packaging catalog MCP/API for SKU search, pricing, inventory, shipping estimates, and cart URLs for packaging supplies. | ✅ Public | [packrift.com/pages/mcp-server-card](https://packrift.com/pages/mcp-server-card) |
 | **Zyla API Hub** | Marketplace with multiple logistics and data APIs. | Varies | [zylalabs.com](https://zylalabs.com) |
 
 ---
