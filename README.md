@@ -58,6 +58,7 @@ A curated list of APIs for logistics, shipping, freight, and supply chain manage
 |-----|-------------|-----------|------|
 | **Zonos (formerly Igloo)** | Landed cost, duty, tax calculation, and HS code classification. | ✅ Limited | [zonos.com](https://zonos.com) |
 | **Avalara** | Tax compliance including customs duties and cross-border calculations. | No | [avalara.com](https://www.avalara.com) |
+| **Classify7** | API that classifies products for dangerous-goods shipping and returns sourced hazard details plus carrier-specific ground and air positions. | ✅ Free — 1 classification/day | [classify7.com](https://www.classify7.com) |
 | **Open Customs** | Community-driven HS code search and tariff data. | ✅ Free | [opencustoms.info](https://opencustoms.info) |
 | **Trade Tariff (UK Gov)** | UK trade tariff data — duties, quotas, and commodity codes. | ✅ Free | [api.trade.gov.uk](https://api.trade.gov.uk) |
 
