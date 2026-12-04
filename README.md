@@ -77,6 +77,7 @@ A curated list of APIs for logistics, shipping, freight, and supply chain manage
 | **HERE Routing** | Truck-specific routing with weight, height, and hazmat restrictions. | ✅ 250K tx/mo | [developer.here.com](https://developer.here.com) |
 | **Google Routes API** | Route optimization and distance matrix for fleet management. | ✅ $200 credit/mo | [developers.google.com/maps](https://developers.google.com/maps) |
 | **Trucker Path** | Truck stops, fuel prices, and trucker amenities. | Limited | [truckerpath.com](https://truckerpath.com) |
+| **TruckerFetch API** | Source-dated FMCSA carrier, operating authority, and insurance filing research for U.S. trucking. | No (Pro required) | [truckerfetch.com/api](https://truckerfetch.com/api) |
 
 ## 📦 Shipping & Carriers
 
